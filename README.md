@@ -97,3 +97,10 @@ To retrain the PyTorch model on CUDA GPU:
 ```bash
 python train.ipynb
 ```
+
+---
+
+## License
+
+This project is licensed under the [Apache License 2.0](LICENSE).
+
