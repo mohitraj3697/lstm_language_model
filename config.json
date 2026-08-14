@@ -1,0 +1,6 @@
+{
+    "max_sequence_len": 325,
+    "total_words": 4994,
+    "vocab_size": 4993,
+    "trained_on": "NVIDIA GeForce RTX 4050 Laptop GPU"
+}
